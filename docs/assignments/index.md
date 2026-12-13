@@ -8,10 +8,10 @@ your first submission.
 
 | ID | Title | Module | Course outcomes | Released | Due | Marks |
 | -- | ----- | ------ | --------------- | -------- | --- | ----- |
-| [A01](A01.md) | Computing paradigms and enabling technologies | 1 | CO1 | To be confirmed | To be confirmed | 20 |
-| [A02](A02.md) | Cluster design, availability and job management | 2 | CO2 | To be confirmed | To be confirmed | 20 |
-| [A03](A03.md) | Virtualization levels, VMM design and live migration | 3 | CO3 | To be confirmed | To be confirmed | 20 |
-| [A04](A04.md) | Cloud models, microservices and Docker | 4 | CO4, CO5 | To be confirmed | To be confirmed | 20 |
+| [A01](A01.md) | Computing paradigms and enabling technologies | 1 | CO1 | To be confirmed | To be confirmed | 15 |
+| [A02](A02.md) | Cluster design, availability and job management | 2 | CO2 | To be confirmed | To be confirmed | 15 |
+| [A03](A03.md) | Virtualization levels, VMM design and live migration | 3 | CO3 | To be confirmed | To be confirmed | 15 |
+| [A04](A04.md) | Cloud models, microservices and Docker | 4 | CO4, CO5 | To be confirmed | To be confirmed | 15 |
 
 ## How the assignments cover the course outcomes
 
@@ -20,11 +20,11 @@ outcome.
 
 | Course outcome | Bloom's level | A01 | A02 | A03 | A04 |
 | -------------- | ------------- | --- | --- | --- | --- |
-| CO1: Illustrate enabling technologies for network-based systems | K3 | 20 | | | |
-| CO2: Use cluster architectures; job and resource management | K4 | | 20 | | |
-| CO3: Explain levels of virtualization and VMM design | K2 | | | 20 | |
-| CO4: Articulate cloud models, design objectives and costs | K4 | | | | 8 |
-| CO5: Explain microservices, IPC and containers (Docker) | K3 | | | | 12 |
+| CO1: Illustrate enabling technologies for network-based systems | K3 | 15 | | | |
+| CO2: Use cluster architectures; job and resource management | K4 | | 15 | | |
+| CO3: Explain levels of virtualization and VMM design | K2 | | | 15 | |
+| CO4: Articulate cloud models, design objectives and costs | K4 | | | | 6 |
+| CO5: Explain microservices, IPC and containers (Docker) | K3 | | | | 9 |
 
 ## How the assignments cover the programme outcomes
 
