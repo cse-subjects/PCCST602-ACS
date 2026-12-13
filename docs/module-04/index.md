@@ -10,6 +10,10 @@
 - Containers: comparison of virtual machines and containers
 - Introduction to Docker; case study: Docker containers, architecture, components, examples
 
+## Assignment
+
+[A04: Cloud models, microservices and Docker](../assignments/A04.md)
+
 ## Lectures
 
 <!-- course:lectures -->

@@ -9,6 +9,10 @@
 - Technologies for network-based systems: multicore CPUs and multithreading technologies, GPU computing, virtual machines
 - System models for distributed and cloud computing: clusters, grids, P2P systems, clouds
 
+## Assignment
+
+[A01: Computing paradigms and enabling technologies](../assignments/A01.md)
+
 ## Lectures
 
 <!-- course:lectures -->

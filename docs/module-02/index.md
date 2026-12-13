@@ -8,6 +8,10 @@
 - High availability through redundancy; fault-tolerant cluster configurations; checkpoint and recovery techniques
 - Cluster job and resource management: job scheduling methods; job management system administration, job types, migration schemes
 
+## Assignment
+
+[A02: Cluster design, availability and job management](../assignments/A02.md)
+
 ## Lectures
 
 <!-- course:lectures -->

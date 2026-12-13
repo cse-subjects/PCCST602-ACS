@@ -9,6 +9,10 @@
 - Virtual clusters and resource management
 - Live VM migration steps; migration of memory, files and network resources
 
+## Assignment
+
+[A03: Virtualization levels, VMM design and live migration](../assignments/A03.md)
+
 ## Lectures
 
 <!-- course:lectures -->
