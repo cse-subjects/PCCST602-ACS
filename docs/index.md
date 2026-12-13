@@ -8,10 +8,13 @@ hide:
 
 ## About this course
 
-!!! note "To be confirmed"
-    A short introduction to Advanced Computing Systems will appear here once the official
-    syllabus has been added. Until then, see the [syllabus page](syllabus.md)
-    for what is confirmed so far.
+This course introduces the computational models behind modern distributed
+systems: high-performance and high-throughput computing, computer clusters,
+virtualization, cloud computing, microservices and containers, with Docker
+as a case study.
+
+See the [syllabus](syllabus.md) for the full topic list, outcomes and
+assessment.
 
 ## Latest announcements
 
@@ -30,7 +33,7 @@ and the instructor can see your work.
 - [Syllabus](syllabus.md): course objectives, outcomes, module topics and textbooks
 - [Course plan](course-plan.md): the week-by-week teaching schedule
 - [Question bank](question-bank/index.md) and [previous-year questions](previous-year-questions/index.md) for exam practice
-- [Practicals](practicals/index.md) and [mini-projects](mini-projects/index.md)
+- [Practicals](practicals/index.md) and the [microproject](mini-projects/index.md)
 - [Resources](resources/index.md): textbooks, references and useful links
 - [Getting started](getting-started.md): new to this website or to GitHub? Start here.
 

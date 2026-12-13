@@ -1,7 +1,14 @@
-# Module 4
+# Module 4: Cloud Computing, Microservices and Containers
 
-!!! note "To be confirmed"
-    The title and topics of this module will be added from the official syllabus.
+9 contact hours. Topics from the official syllabus:
+
+- Cloud computing and service models: private, public and hybrid clouds
+- Cloud design objectives and cost model
+- Infrastructure-as-a-Service, Platform-as-a-Service, Software-as-a-Service
+- Microservices: introduction, advantages and disadvantages
+- Interprocess communication: types of interactions, protocol, standard and message format, discovery service, API gateway, service registry
+- Containers: comparison of virtual machines and containers
+- Introduction to Docker; case study: Docker containers, architecture, components, examples
 
 ## Lectures
 

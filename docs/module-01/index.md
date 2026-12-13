@@ -1,7 +1,13 @@
-# Module 1
+# Module 1: Distributed System Models and Enabling Technologies
 
-!!! note "To be confirmed"
-    The title and topics of this module will be added from the official syllabus.
+7 contact hours. Topics from the official syllabus:
+
+- The age of internet computing: high performance and high throughput computing
+- Centralized, parallel, distributed and cloud computing
+- Design objectives of HPC and HTC
+- IoT and cyber-physical systems
+- Technologies for network-based systems: multicore CPUs and multithreading technologies, GPU computing, virtual machines
+- System models for distributed and cloud computing: clusters, grids, P2P systems, clouds
 
 ## Lectures
 

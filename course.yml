@@ -10,7 +10,7 @@ course:
   academic_year: "2026-2027"
   department: "Computer Science and Engineering"
   university: "APJ Abdul Kalam Technological University (KTU)"
-  college: "To be confirmed"
+  college: "Viswajyothi College of Engineering and Technology"
   instructor: "Rahul Babu"
   organization: "cse-subjects"
   repository: "PCCST602-ACS"
@@ -23,20 +23,17 @@ theme:
   accent_dark: "#9AA5F5"
 
 # One entry per module. status: upcoming | current | done
-# Set title from the official syllabus; leave it empty until then.
+# Titles are from the official KTU syllabus.
 modules:
   - number: 1
-    title:
+    title: "Distributed System Models and Enabling Technologies"
     status: upcoming
   - number: 2
-    title:
+    title: "Computer Clusters"
     status: upcoming
   - number: 3
-    title:
+    title: "Virtualization"
     status: upcoming
   - number: 4
-    title:
-    status: upcoming
-  - number: 5
-    title:
+    title: "Cloud Computing, Microservices and Containers"
     status: upcoming

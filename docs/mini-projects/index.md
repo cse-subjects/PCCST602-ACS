@@ -1,6 +1,8 @@
-# Mini-projects
+# Microproject
 
-Project guidelines, team rules, milestones and evaluation criteria.
+Continuous internal evaluation includes **15 marks for an assignment or
+microproject**. See [assessment](../syllabus.md#assessment).
 
 !!! note "To be confirmed"
-    Mini-project details will be published here.
+    Whether this is an assignment or a microproject, and its topics, team
+    size and deadlines, will be announced in class and posted here.

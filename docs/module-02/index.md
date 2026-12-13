@@ -1,7 +1,12 @@
-# Module 2
+# Module 2: Computer Clusters
 
-!!! note "To be confirmed"
-    The title and topics of this module will be added from the official syllabus.
+11 contact hours. Topics from the official syllabus:
+
+- Clustering for massive parallelism: design objectives, design issues, ensuring high availability, cluster families
+- Cluster architecture; GPU clusters and their components
+- Design principles: single system image features
+- High availability through redundancy; fault-tolerant cluster configurations; checkpoint and recovery techniques
+- Cluster job and resource management: job scheduling methods; job management system administration, job types, migration schemes
 
 ## Lectures
 

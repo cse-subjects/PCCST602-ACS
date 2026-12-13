@@ -1,7 +1,13 @@
-# Module 3
+# Module 3: Virtualization
 
-!!! note "To be confirmed"
-    The title and topics of this module will be added from the official syllabus.
+9 contact hours. Topics from the official syllabus:
+
+- Introduction; virtualization at different levels and their comparison
+- VMM design requirements; OS-level virtualization
+- Virtualization structures and mechanisms
+- CPU, memory and I/O virtualization
+- Virtual clusters and resource management
+- Live VM migration steps; migration of memory, files and network resources
 
 ## Lectures
 
